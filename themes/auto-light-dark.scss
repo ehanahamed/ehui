@@ -1,0 +1,15 @@
+@use "../src/scss/theme-svgs.scss";
+@use "./light.scss";
+@use "./dark.scss";
+@use "./monochrome.scss";
+
+:root {
+    @include light.theme;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        @include dark.theme;
+    }
+}
+
