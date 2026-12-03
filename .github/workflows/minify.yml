@@ -26,6 +26,6 @@ jobs:
           cd ehui
           git add .
           git config --global user.name "Ehan A"
-          git config --global user.email "ehan@ehanaha.me"
+          git config --global user.email "ehan@ehan.dev"
           git commit -m "Minify css"
           git push https://ehanahamed:${{ secrets.GH_TOKEN }}@github.com/ehanahamed/ehui.git "${{ inputs.branch }}"
