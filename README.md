@@ -11,12 +11,12 @@ https://ehan.dev/ehui
 Get EhUI from `site/css/ehui.min.css`, and a theme from `site/themes/`.
 ```html
 <link rel="stylesheet" href="css/ehui.min.css">
-<link rel="stylesheet" href="themes/auto.min.css">
+<link rel="stylesheet" href="themes/auto-light-dark.min.css">
 ```
 
-EhUI's colors are defined in those theme css files, so you need one. `auto.min.css` is a good default. (it's automatic light/dark based on users' browser settings) We also have seperate `dark.min.css` and `light.min.css`, and you can easily make your own theme and/or configure how your project uses/switches themes however you want.
+EhUI's colors are defined in those theme css files, so you need one. `auto-light-dark.min.css` is a good default. (it's automatic light/dark based on users' browser settings) We also have seperate `dark.min.css` and `light.min.css`, and you can easily make your own theme and/or configure how your project uses/switches themes however you want.
 
-I reccomend hosting/serving the css files yourself, under your own site or on your own server, because the css files from `https://ehan.dev/ehui/css/` and `https://ehan.dev/ehui/themes/` are updated often, and have frequent breaking changes. (Even my/our own projects, like [Quizfreely](https://quizfreely.com), use a seperate copy of EhUI's css to avoid accidentally breaking styles across different projects/sites/apps)
+I reccomend hosting/serving the css files yourself, under your own site or on your own server, because the css files from `https://ehan.dev/ehui/css/` and `https://ehan.dev/ehui/themes/` are updated often, and have frequent breaking changes. (Even my/our own projects, like [Quizfreely](https://quizfreely.org), use a seperate copy of EhUI's css to avoid accidentally breaking styles across different projects/sites/apps)
 
 Btw, EhUI doesn't need any JavaScript. Even dropdowns, accordians, and other interactive stuff work without JavaScript. Obviously, EhUI also works well with JavaScript too, it's just not required if you don't need it.
 
