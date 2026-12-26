@@ -1,5 +1,3 @@
-@use "../src/scss/theme-svgs.scss";
-
 @mixin theme {
     color-scheme: dark;
     --ohno: #ff6666;
@@ -51,8 +49,6 @@
     --select-bg: #303030;
     --above-box-shadow-color: rgba(0, 0, 0, 0.4);
     --button-box-shadow-color: rgba(0, 0, 0, 0.2);
-
-    @include theme-svgs.waves(#010101 /* bg-0 */, #010101 /* extra-bg */);
 }
 
 .theme-midnight,
