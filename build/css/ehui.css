@@ -1,8 +1,3 @@
-/*!
-  EhUI is free and open source
-  Copyright (c) Ehan Ahamed and contributors
-  https://ehan.dev/ehui/LICENSE.txt
-*/
 /* Inter removed from font stack for now because of issues with accents on cyrllic characters */
 @layer ehui {
   html {
